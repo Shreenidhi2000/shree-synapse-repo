@@ -1,0 +1,17 @@
+{
+	"name": "synapse_sql",
+	"properties": {
+		"content": {
+			"query": "create database shreedb;\n--default schema our tales are referred is dbo schema\nuse shreedb;",
+			"metadata": {
+				"language": "sql"
+			},
+			"currentConnection": {
+				"databaseName": "shreedb",
+				"poolName": "Built-in"
+			},
+			"resultLimit": 5000
+		},
+		"type": "SqlQuery"
+	}
+}
